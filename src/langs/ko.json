@@ -70,7 +70,7 @@
                     "error_new_value_multiple": "입력이 올바르지 않습니다",
                     "error_new_value_single": "입력이 올바르지 않습니다"
                 },
-                "scheduled_text": "예약됨",
+                "scheduled_text": "예약",
                 "scheduled_settings": {
                   "title": "예약 설정"
                 },
