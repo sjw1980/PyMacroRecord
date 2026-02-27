@@ -88,7 +88,7 @@
                 "keyboard_text": "키보드",
                 "show_events_statut": "상태 표시줄에 이벤트 표시"
             },
-            "json_compact": "매크로 데이터 축약",
+            "json_compact": "매크로 데이터 공간 축약",
             "settings_menu": {
                 "settings_text": "설정",
                 "always_import_macro_settings": "매크로 설정 항상 가져오기",
